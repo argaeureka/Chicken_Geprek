@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayam Geprek KVC Parepare - Fun Cooking Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Bunge+Spice&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1 class="game-title">AYAM GEPREK<br><span>KVC PAREPARE</span></h1>
+            <button id="start-btn" class="main-btn">TOSAN! (Mulai)</button>
+        </div>
+
+        <!-- Preparation Screen -->
+        <div id="prep-screen" class="screen">
+            <h2>Pilih Level Pedas! 🔥</h2>
+            <div class="chili-selector">
+                <div class="chili-option" data-level="1">🌶️<br>Cupu</div>
+                <div class="chili-option active" data-level="3">🌶️🌶️🌶️<br>Sedang</div>
+                <div class="chili-option" data-level="10">🌶️🌶️🌶️🌶️🌶️<br>MAUT!</div>
+            </div>
+            <div class="chicken-preview">
+                <img src="assets/chicken.png" alt="Ayam" id="prep-chicken">
+            </div>
+            <button id="go-smash-btn" class="main-btn">Lanjut Geprek!</button>
+        </div>
+
+        <!-- Smash Screen -->
+        <div id="smash-screen" class="screen">
+            <div class="instruction">GEPREK AYAMNYA! <br> (Ketuk Cepat!)</div>
+            <div class="mortar-area">
+                <img src="assets/mortar.png" alt="Cobek" id="mortar-img">
+                <img src="assets/chicken.png" alt="Ayam" id="smash-chicken">
+                <div id="damage-particles"></div>
+            </div>
+            <div class="progress-bar-container">
+                <div id="smash-progress"></div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="result-screen" class="screen">
+            <h2>GEPREK SELESAI! ✨</h2>
+            <div class="final-dish">
+                <div class="dish-plate">
+                    <img src="assets/chicken.png" alt="Ayam Geprek" id="final-chicken">
+                    <div id="sambal-layer"></div>
+                </div>
+            </div>
+            <p id="result-message">Enak Banget!</p>
+            <button id="restart-btn" class="main-btn">Masak Lagi</button>
+        </div>
+    </div>
+
+    <!-- Audio (optional, but good for kids) -->
+    <audio id="hit-sound" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-preview.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
